@@ -207,35 +207,35 @@ You should be able to demonstrate:
 
 ## Proof of Execution Checklist
 
-Include these in your final GitHub submission:
+
 
 - screenshot of Mininet topology running
 
-![alt text](image.png)
+![Mininet topology](screenshots/topology.png)
 
 - screenshot of successful `h1 ping -c 3 h2`
 
-![alt text](image-1.png)
+![Allowed ICMP](screenshots/icmp-allowed.png)
 
 - screenshot of blocked `h1 ping -c 3 h3`
 
-![alt text](image-2.png)
+![Blocked ICMP](screenshots/icmp-blocked.png)
 
 - screenshot of TCP `iperf` output
 
-![alt text](image-3.png)
+![TCP output](screenshots/tcp-output.png)
 
 - screenshot of UDP `iperf` output
 
-![alt text](image-4.png)
+![UDP output](screenshots/udp-output.png)
 
 - screenshot of controller logs showing `ICMP`, `TCP`, and `UDP` classification
 
-![alt text](image-5.png)
+![Controller logs](screenshots/controller-logs.png)
 
 - screenshot of `ovs-ofctl dump-flows`
 
-![alt text](image-6.png)
+![Flow table](screenshots/flows.png)
 
 ## Test Command
 
